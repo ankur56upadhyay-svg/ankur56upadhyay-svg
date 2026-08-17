@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ankur Upadhyay 👋
+### 💻 First-year BTech CSE (AI & ML) Student | Aspiring Open-Source Developer
+
+Welcome to my digital workspace! I am currently focused on building a strong foundation in core computer science, systems programming, and IoT. My primary target for the upcoming year is to start contributing to open-source organizations for **GSoC 2027**.
+
+## 🚀 What I'm currently working on:
+*   **Core CS:** Grinding through Harvard's **CS50** curriculum and translating cloud-based code into local standard C.
+
+## 🛠️ Languages and Tools:
+*   **Languages:** C, C++, 
+*   **Tools & Environments:** Git, GitHub, VS Code, Hi there 👋
 
 <!--
 **ankur56upadhyay-svg/ankur56upadhyay-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
