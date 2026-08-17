@@ -8,7 +8,7 @@ Welcome to my digital workspace! I am currently focused on building a strong fou
 
 ## 🛠️ Languages and Tools:
 *   **Languages:** C, C++, 
-*   **Tools & Environments:** Git, GitHub, VS Code, Hi there 👋
+*   **Tools & Environments:** Git, GitHub, VS Code
 
 <!--
 **ankur56upadhyay-svg/ankur56upadhyay-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
